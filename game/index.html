@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tidecall Spire — a roguelike deckbuilder</title>
+<meta name="description" content="Climb a drowned lighthouse spire one landing at a time. Draft cards, read enemy intents, gather relics, and face the Lantern Leviathan.">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<div id="sea" aria-hidden="true">
+  <div class="moon"></div>
+  <svg class="spire-silhouette" viewBox="0 0 1200 720" preserveAspectRatio="xMidYMax slice">
+    <path d="M0 720 L0 560 Q180 520 340 552 T700 540 T1200 566 L1200 720 Z" class="wave wave-back"/>
+    <path d="M1010 560 L1042 250 L1058 250 L1090 560 Z" class="tower"/>
+    <rect x="1036" y="196" width="28" height="54" rx="6" class="lamp-room"/>
+    <path d="M1028 196 L1050 168 L1072 196 Z" class="tower"/>
+    <path d="M0 720 L0 622 Q220 586 430 614 T860 606 T1200 628 L1200 720 Z" class="wave wave-front"/>
+  </svg>
+  <div class="motes"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+</div>
+<main id="app" aria-label="Tidecall Spire game"></main>
+<div id="floaters" aria-hidden="true"></div>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
